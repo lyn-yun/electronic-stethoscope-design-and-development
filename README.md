@@ -1,4 +1,4 @@
-# 电子听诊器的设计与开发
+﻿# 电子听诊器的设计与开发
 
 **Intelligent Electronic Stethoscope: Design, Hardware, and Physiological Signal Visualization**
 
@@ -151,3 +151,4 @@ build\Release\HeartSoundMonitor.exe
 **作者**：陈诗睿 · 四川大学生物医学工程学院 · 医学信息工程  
 **仓库名（中文含义）**：电子听诊器的设计与开发  
 **GitHub**：https://github.com/lyn-yun/electronic-stethoscope-design-and-development  
+
