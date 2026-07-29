@@ -1,0 +1,36 @@
+# Build
+**/build/
+**/Debug/
+**/Release/
+**/x64/
+**/.vs/
+**/*.user
+**/*.suo
+**/CMakeCache.txt
+**/CMakeFiles/
+**/cmake_install.cmake
+**/*.obj
+**/*.exe
+**/*.pdb
+**/*.ilk
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/.venv/
+**/dist/
+**/*.egg-info/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.lnk
+
+# Local recordings (keep samples/)
+Recordings/
+**/Recordings/
+
+# Large binary dumps if re-added
+**/PulseWaveMonitor.exe
